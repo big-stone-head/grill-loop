@@ -1,0 +1,5 @@
+{
+  "name": "grill-loop",
+  "version": "1.0.0",
+  "description": "Stage-gated OODA alignment-and-execution loop for nonlinear, multi-stage tasks."
+}

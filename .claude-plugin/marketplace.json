@@ -1,0 +1,17 @@
+{
+  "name": "big-stone-head",
+  "owner": {
+    "name": "big-stone-head",
+    "url": "https://github.com/big-stone-head"
+  },
+  "description": "Agent skills by big-stone-head, starting with grill-loop.",
+  "plugins": [
+    {
+      "name": "grill-loop",
+      "source": "./",
+      "description": "Stage-gated OODA alignment-and-execution loop with explore-execute-reframe cycles across stages.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

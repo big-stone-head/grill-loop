@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "grill-loop",
+  "version": "1.0.0",
+  "description": "Stage-gated OODA alignment-and-execution loop for nonlinear, multi-stage tasks where goals and premises evolve with evidence.",
+  "author": {
+    "name": "big-stone-head",
+    "url": "https://github.com/big-stone-head"
+  },
+  "homepage": "https://github.com/big-stone-head/grill-loop",
+  "repository": "https://github.com/big-stone-head/grill-loop",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "ooda",
+    "workflow",
+    "planning",
+    "alignment",
+    "grill-loop"
+  ]
+}
